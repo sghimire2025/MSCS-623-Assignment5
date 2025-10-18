@@ -1,0 +1,20 @@
+{
+  "name": "schedulemanagement-js",
+  "version": "1.0.0",
+  "description": "Assignment-4 Schedule Management",
+  "license": "ISC",
+  "author": "Suresh Ghimire",
+  "type": "module",
+  "main": "./src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "dependencies": {
+    "csv-parse": "^6.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
